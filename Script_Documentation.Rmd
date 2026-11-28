@@ -1,0 +1,31 @@
+---
+title: "Retail Sales Data Exploration: Script Documentation"
+output: html_document
+---
+
+> **AI Assistance Declaration:** ChatGPT (GPT-6.2, November 28, 2026) generated this draft and example script. Actual prompts are recorded in [Appendix.md](Appendix.md). Student verification has not been performed. No numerical analysis results are claimed.
+
+# Purpose
+The illustrative `scripts/sales_analysis.R` script imports a fictional retail dataset and displays its structure and sample records.
+
+## Inputs
+The input is `data/retail_sales.csv`, with `Date`, `Product`, `Category`, `Quantity` and `UnitPrice` columns. Prices are expressed in CAD.
+
+## Processing
+The script loads the CSV into a data frame, converts the date field to an R date, and uses console inspection functions to display its contents.
+
+```{r import-example, eval=FALSE}
+sales <- read.csv("data/retail_sales.csv", stringsAsFactors = FALSE)
+sales$Date <- as.Date(sales$Date)
+str(sales)
+head(sales)
+```
+
+## Outputs
+The expected output is a console view of column types and sample rows. No calculated metrics or output files are produced.
+
+## Dependencies
+Base R is sufficient for the example script. Knitting requires `rmarkdown`, `knitr` and Pandoc.
+
+## Validation
+The example is displayed without execution during knitting. Actual execution and HTML preview remain unverified.
